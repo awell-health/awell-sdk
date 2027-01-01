@@ -5737,7 +5737,7 @@ const RAW_RUNTIME_STATE =
           ["whatwg-encoding", "npm:3.1.1"],\
           ["whatwg-mimetype", "npm:4.0.0"],\
           ["whatwg-url", "npm:14.2.0"],\
-          ["ws", "virtual:760277fdb4106a77fc4e6c8dab35283621965ac91eef109575fa201737f01cd9d78fcd326210be5e37d16738610a65b950025cfc5a6928ebd5abaf47546456c7#npm:8.23.0"],\
+          ["ws", "virtual:760277fdb4106a77fc4e6c8dab35283621965ac91eef109575fa201737f01cd9d78fcd326210be5e37d16738610a65b950025cfc5a6928ebd5abaf47546456c7#npm:8.23.4"],\
           ["xml-name-validator", "npm:5.0.0"]\
         ],\
         "packagePeers": [\
@@ -8158,17 +8158,17 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["ws", [\
-      ["npm:8.23.0", {\
-        "packageLocation": "./.yarn/cache/ws-npm-8.23.0-1574681027-1de9b70701.zip/node_modules/ws/",\
+      ["npm:8.23.4", {\
+        "packageLocation": "./.yarn/cache/ws-npm-8.23.4-5db2009b06-81233c0455.zip/node_modules/ws/",\
         "packageDependencies": [\
-          ["ws", "npm:8.23.0"]\
+          ["ws", "npm:8.23.4"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:760277fdb4106a77fc4e6c8dab35283621965ac91eef109575fa201737f01cd9d78fcd326210be5e37d16738610a65b950025cfc5a6928ebd5abaf47546456c7#npm:8.23.0", {\
-        "packageLocation": "./.yarn/__virtual__/ws-virtual-9d7b8438a0/0/cache/ws-npm-8.23.0-1574681027-1de9b70701.zip/node_modules/ws/",\
+      ["virtual:760277fdb4106a77fc4e6c8dab35283621965ac91eef109575fa201737f01cd9d78fcd326210be5e37d16738610a65b950025cfc5a6928ebd5abaf47546456c7#npm:8.23.4", {\
+        "packageLocation": "./.yarn/__virtual__/ws-virtual-8e5c534127/0/cache/ws-npm-8.23.4-5db2009b06-81233c0455.zip/node_modules/ws/",\
         "packageDependencies": [\
-          ["ws", "virtual:760277fdb4106a77fc4e6c8dab35283621965ac91eef109575fa201737f01cd9d78fcd326210be5e37d16738610a65b950025cfc5a6928ebd5abaf47546456c7#npm:8.23.0"],\
+          ["ws", "virtual:760277fdb4106a77fc4e6c8dab35283621965ac91eef109575fa201737f01cd9d78fcd326210be5e37d16738610a65b950025cfc5a6928ebd5abaf47546456c7#npm:8.23.4"],\
           ["@types/bufferutil", null],\
           ["@types/utf-8-validate", null],\
           ["bufferutil", null],\
